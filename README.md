@@ -1,5 +1,3 @@
-# DEPRECATED!!! This repository is not maintained anymore!
-
 # ctrl_lib - Controller Library for Whole-Body Control
 
 [Code API](http://arc-opt.github.io/orogen-ctrl_lib/)  | [Full Documentation](https://arc-opt.github.io/Documentation/)
@@ -43,13 +41,13 @@ This task library is for sole use within the [Rock framework](https://www.rock-r
 
 ## Testing
 
-Please check the unit tests [here](https://github.com/ARC-OPT/orogen-ctrl_lib/tree/master/test), as well as the [tutorials](https://github.com/ARC-OPT/orogen-wbc/tree/master/tutorials) in the WBC task library. 
+Please check the unit tests [here](https://github.com/dfki-ric/orogen-ctrl_lib/tree/master/test), as well as the [tutorials](https://github.com/dfki-ric/orogen-wbc/tree/master/tutorials) in the WBC task library. 
 
 ## Contributing
 
-Please use the [issue tracker](https://github.com/ARC-OPT/orogen-ctrl_lib/issues) to submit bug reports and feature requests.
+Please use the [issue tracker](https://github.com/dfki-ric/orogen-ctrl_lib/issues) to submit bug reports and feature requests.
 
-Please use merge requests as described [here](https://github.com/ARC-OPT/orogen-ctrl_lib/blob/master/CONTRIBUTING.md) to add/adapt functionality. 
+Please use merge requests as described [here](https://github.com/dfki-ric/orogen-ctrl_lib/blob/master/CONTRIBUTING.md) to add/adapt functionality. 
 
 ## License
 
